@@ -1,0 +1,554 @@
+{
+  "formatVersion": 1,
+  "id": "test-room-5746b9",
+  "title": "Test room",
+  "description": "Dinner with the family, and the Aunt has questions.",
+  "opponentName": "Aunt",
+  "playerName": "You",
+  "playerCards": [
+    {
+      "id": "attack.1",
+      "type": "Attack",
+      "power": 1,
+      "name": "Under the Belt",
+      "text": "Aim below the belt - throw a shady comment. I'm sure it was deserved.",
+      "picture": ""
+    },
+    {
+      "id": "attack.2",
+      "type": "Attack",
+      "power": 2,
+      "name": "Sarcastic Walrus",
+      "text": "Can I interest you in a sarcastic, petty comment?",
+      "picture": ""
+    },
+    {
+      "id": "attack.3",
+      "type": "Attack",
+      "power": 3,
+      "name": "Old Book",
+      "text": "Attack her core beliefs - they are outdated, unimaginative, boooring.",
+      "picture": ""
+    },
+    {
+      "id": "attack.4",
+      "type": "Attack",
+      "power": 4,
+      "name": "Light bulb",
+      "text": "You're Tesla-smart, capable, successful. Outsmart her with complex research and data.",
+      "picture": ""
+    },
+    {
+      "id": "defend.1",
+      "type": "Defend",
+      "power": 1,
+      "name": "Pinnochio",
+      "text": "A little white lie never killed nobody. Tweak the truth, say what one might want to hear.",
+      "picture": ""
+    },
+    {
+      "id": "defend.2",
+      "type": "Defend",
+      "power": 2,
+      "name": "Theatre Masks",
+      "text": "Humour is the ultimate defence. Don your deflection mask and get ready to laugh!",
+      "picture": ""
+    },
+    {
+      "id": "defend.3",
+      "type": "Defend",
+      "power": 3,
+      "name": "Tree",
+      "text": "Change the subject: dodge questions about your private life and ask about her garden instead.",
+      "picture": ""
+    },
+    {
+      "id": "defend.4",
+      "type": "Defend",
+      "power": 4,
+      "name": "Brick Wall",
+      "text": "Build an impenetrable wall: set a boundary and move on. It's a happy occasion, after all.",
+      "picture": ""
+    }
+  ],
+  "opponentCards": [
+    {
+      "id": "attack.1",
+      "type": "Attack",
+      "power": 1,
+      "name": "Megaphone",
+      "text": "I'm not raising my voice, I can't hear well.",
+      "picture": ""
+    },
+    {
+      "id": "attack.2",
+      "type": "Attack",
+      "power": 2,
+      "name": "College Degree",
+      "text": "A liberal arts degree is the perfect qualification for flipping burgers.",
+      "picture": ""
+    },
+    {
+      "id": "attack.3",
+      "type": "Attack",
+      "power": 3,
+      "name": "Wedding Ring",
+      "text": "You should've put that ring on ages ago.",
+      "picture": ""
+    },
+    {
+      "id": "attack.4",
+      "type": "Attack",
+      "power": 4,
+      "name": "Crying Baby",
+      "text": "A house without a baby is like a cat without its mittens.",
+      "picture": ""
+    },
+    {
+      "id": "defend.1",
+      "type": "Defend",
+      "power": 1,
+      "name": "Apple",
+      "text": "One apple a day, takes the doctor away. And your auntie is happy.",
+      "picture": ""
+    },
+    {
+      "id": "defend.2",
+      "type": "Defend",
+      "power": 2,
+      "name": "Old Times",
+      "text": "This wasn't even the issue back in my day.",
+      "picture": ""
+    },
+    {
+      "id": "defend.3",
+      "type": "Defend",
+      "power": 3,
+      "name": "Love",
+      "text": "Jesus loved his enemies.",
+      "picture": ""
+    },
+    {
+      "id": "defend.4",
+      "type": "Defend",
+      "power": 4,
+      "name": "Passive Aggressive Pigeon",
+      "text": "I didn't shit the human out - the human shit me out.",
+      "picture": ""
+    }
+  ],
+  "environment": [
+    {
+      "effect": "TakeItEasy",
+      "name": "Take it easy",
+      "rule": "Reduce your stress by 2.",
+      "quotes": [
+        "Take a breather, go for a toilet break.",
+        "Light a cigarette.",
+        "Make everyone coffee.",
+        "Refill everyone's glass with rakija."
+      ],
+      "picture": ""
+    },
+    {
+      "effect": "DadJoke",
+      "name": "Dad joke",
+      "rule": "Both players gain 1 stress; your next attack gets +1 value.",
+      "quotes": [
+        "What do you call a fake noodle? An impasta!",
+        "I used to hate facial hair, but then it grew on me.",
+        "Did you hear about the guy who's afraid of escalators? He takes steps to avoid them.",
+        "What did one eye say to the other? 'Between us, something smells.'"
+      ],
+      "picture": ""
+    },
+    {
+      "effect": "BeerHazard",
+      "name": "The sneaky distraction",
+      "rule": "The next attack against you gets -1 value, to a minimum of 0.",
+      "quotes": [
+        "Your uncle accidentally spills beer on your opponent.",
+        "Mom asks if grandma took her pills.",
+        "Dad farts.",
+        "A telephone rings, the annoying uncle from Germany is calling."
+      ],
+      "picture": ""
+    }
+  ],
+  "dialogueRounds": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17
+  ],
+  "dialogue": [
+    {
+      "opponentLine": "I haven't seen you in ages! You're looking kinda thin. Are you eating anything back home?",
+      "playerLine": "It's rude to comment on someone's weight."
+    },
+    {
+      "opponentLine": "It's time for you to settle down, isn't it? When I was your age, I already had two children.",
+      "playerLine": "And two broken marriages... and a drinking problem."
+    },
+    {
+      "opponentLine": "Are you even talking to us? You're staring at that devil's device of yours all the time.",
+      "playerLine": "I'll remember this the next time you ask me to connect your Wi-Fi."
+    },
+    {
+      "opponentLine": "Oh, have you heard about little Johnny? He's already bought his second car! Are you still riding around on that old, dirty bicycle of yours?",
+      "playerLine": "I also heard about his massive debt."
+    },
+    {
+      "opponentLine": "Watch your tone! You keep raising your voice!",
+      "playerLine": "I only care about you, Auntie. You can't hear very well, and I want you to feel included."
+    },
+    {
+      "opponentLine": "Why are you kids so depressed nowadays? Back in my day, we had nothing, and yet we were still satisfied and grateful.",
+      "playerLine": "Yeah, that's why you drank a bottle a day and your husband beat you up."
+    },
+    {
+      "opponentLine": "Why are you wearing those old rags? You should try wearing something more colorful.",
+      "playerLine": "Sure, I'll take inspiration from your stylish outfit."
+    },
+    {
+      "opponentLine": "Why do you keep spending your money on psychotherapy? You should save up and buy something useful.",
+      "playerLine": "If you'd gone to therapy, this dinner would be much more pleasant."
+    },
+    {
+      "opponentLine": "You kids these days think everything is hard and do nothing but complain. Back in my day, we walked to school and worked in the fields with our parents without saying a word.",
+      "playerLine": "Well, that's why you're all such joyful and happy adults today."
+    }
+  ],
+  "shuffleDialogue": true,
+  "introLetter": "Hi, sweetie,\n\nHow are you? Why aren't you calling your worried mom and dad? We might as well be dead!\n\nBut we're still alive and kicking, so please come over and enjoy our special three-course meal. We know you're not eating well in that big city of yours... All that pizza is going to kill you.\n\nWe're looking forward to seeing you soon, sweetie pie!\n\nP.S. Your aunt is invited, too. We all know she's a few cards short of a full deck, but she means well. Please be nice to her!\n",
+  "scene": [
+    {
+      "art": "ChatGPT_Image_Oct_11__2026__10_27_17_AM_1__0.png",
+      "x": 0,
+      "y": 324,
+      "w": 1923.5,
+      "h": 641.5,
+      "rotation": 0,
+      "flipX": false,
+      "order": 0,
+      "color": "F5EAAFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled_floor_0.png",
+      "x": 0,
+      "y": -264.6000061035156,
+      "w": 1967.9000244140625,
+      "h": 552.4000244140625,
+      "rotation": 0,
+      "flipX": false,
+      "order": -1,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Cartoon_Wooden_Table_Perspective.png",
+      "x": -19.399999618530273,
+      "y": -277.6000061035156,
+      "w": 1537.5999755859375,
+      "h": 1023.7000122070312,
+      "rotation": 0,
+      "flipX": false,
+      "order": 6,
+      "color": "FF0000FF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Skeptical_Blonde_Cartoon_Matriarch.png",
+      "x": -276,
+      "y": 277,
+      "w": 516,
+      "h": 345.20001220703125,
+      "rotation": 0,
+      "flipX": false,
+      "order": 3,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": true
+    },
+    {
+      "art": "Untitled-1.png",
+      "x": 216,
+      "y": 108,
+      "w": 189.5,
+      "h": 111.30000305175781,
+      "rotation": 0,
+      "flipX": false,
+      "order": 100,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-2.png",
+      "x": -432,
+      "y": -216,
+      "w": 165.6999969482422,
+      "h": 112.30000305175781,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-3.png",
+      "x": -216,
+      "y": 108,
+      "w": 299.3999938964844,
+      "h": 188.60000610351562,
+      "rotation": 0,
+      "flipX": false,
+      "order": 100,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-4.png",
+      "x": 432,
+      "y": -324,
+      "w": 226,
+      "h": 186.10000610351562,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-5.png",
+      "x": 324,
+      "y": -216,
+      "w": 103,
+      "h": 88.5,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-5.png",
+      "x": 304.70001220703125,
+      "y": 151.3000030517578,
+      "w": 103,
+      "h": 88.5,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-5.png",
+      "x": -540,
+      "y": -324,
+      "w": 103,
+      "h": 88.5,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-5.png",
+      "x": -290.5,
+      "y": -23.799999237060547,
+      "w": 82.5,
+      "h": 70.80000305175781,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "Untitled-5.png",
+      "x": 324,
+      "y": 0,
+      "w": 103,
+      "h": 88.5,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "deda_1.png",
+      "x": -571.2999877929688,
+      "y": 59.400001525878906,
+      "w": 473.29998779296875,
+      "h": 445.1000061035156,
+      "rotation": -0.6000000238418579,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": true,
+      "opponent": false
+    },
+    {
+      "art": "kid.png",
+      "x": -809.4000244140625,
+      "y": -311,
+      "w": 260.29998779296875,
+      "h": 520.5,
+      "rotation": 0,
+      "flipX": false,
+      "order": 8,
+      "color": "FFFFFFFF",
+      "breathe": true,
+      "opponent": false
+    },
+    {
+      "art": "Unimpressed_Bald_Cartoon_Man.png",
+      "x": 554,
+      "y": -8.600000381469727,
+      "w": 386.5,
+      "h": 547.2999877929688,
+      "rotation": 0,
+      "flipX": false,
+      "order": 7,
+      "color": "FFFFFFFF",
+      "breathe": true,
+      "opponent": false
+    },
+    {
+      "art": "mama.png",
+      "x": -864,
+      "y": -16.200000762939453,
+      "w": 422.6000061035156,
+      "h": 769.7999877929688,
+      "rotation": 0,
+      "flipX": false,
+      "order": 3,
+      "color": "FFFFFFFF",
+      "breathe": true,
+      "opponent": false
+    },
+    {
+      "art": "baka.png",
+      "x": 682.5999755859375,
+      "y": -294.79998779296875,
+      "w": 448.6000061035156,
+      "h": 638.0999755859375,
+      "rotation": 0,
+      "flipX": false,
+      "order": 8,
+      "color": "FFFFFFFF",
+      "breathe": true,
+      "opponent": false
+    },
+    {
+      "art": "Circle.png",
+      "x": -554,
+      "y": -216,
+      "w": 337.1000061035156,
+      "h": 337.1000061035156,
+      "rotation": 0,
+      "flipX": false,
+      "order": 2,
+      "color": "D6D2DBFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "radio.png",
+      "x": 839.2000122070312,
+      "y": -9.699999809265137,
+      "w": 217.6999969482422,
+      "h": 331.29998779296875,
+      "rotation": 0,
+      "flipX": false,
+      "order": 2,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "titotitotito_1_0.png",
+      "x": 756,
+      "y": 300.3999938964844,
+      "w": 172.5,
+      "h": 215.60000610351562,
+      "rotation": 0,
+      "flipX": false,
+      "order": 1,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "kriz.png",
+      "x": -370.3999938964844,
+      "y": 324,
+      "w": 127.5999984741211,
+      "h": 153.39999389648438,
+      "rotation": 0,
+      "flipX": false,
+      "order": 1,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    },
+    {
+      "art": "baka.png",
+      "x": 193,
+      "y": -92,
+      "w": 354,
+      "h": 518,
+      "rotation": 0,
+      "flipX": false,
+      "order": 101,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    }
+  ],
+  "library": [
+    "ChatGPT_Image_Oct_11__2026__10_27_17_AM_1__0.png",
+    "Untitled_floor_0.png",
+    "Cartoon_Wooden_Table_Perspective.png",
+    "Skeptical_Blonde_Cartoon_Matriarch.png",
+    "Untitled-1.png",
+    "Untitled-2.png",
+    "Untitled-3.png",
+    "Untitled-4.png",
+    "Untitled-5.png",
+    "deda_1.png",
+    "kid.png",
+    "Unimpressed_Bald_Cartoon_Man.png",
+    "mama.png",
+    "baka.png",
+    "Circle.png",
+    "radio.png",
+    "titotitotito_1_0.png",
+    "kriz.png"
+  ],
+  "bubbleOffset": {
+    "x": -0.09086459875106812,
+    "y": -0.161981463432312
+  }
+}
