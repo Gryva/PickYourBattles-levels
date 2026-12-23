@@ -1,0 +1,251 @@
+{
+  "formatVersion": 1,
+  "id": "tiny-test-114465",
+  "title": "Tiny test",
+  "description": "Dinner with the family, and the Aunt has questions.",
+  "opponentName": "Aunt",
+  "playerName": "You",
+  "playerCards": [
+    {
+      "id": "attack.1",
+      "type": "Attack",
+      "power": 1,
+      "name": "Under the Belt",
+      "text": "Aim below the belt - throw a shady comment. I'm sure it was deserved.",
+      "picture": ""
+    },
+    {
+      "id": "attack.2",
+      "type": "Attack",
+      "power": 2,
+      "name": "Sarcastic Walrus",
+      "text": "Can I interest you in a sarcastic, petty comment?",
+      "picture": ""
+    },
+    {
+      "id": "attack.3",
+      "type": "Attack",
+      "power": 3,
+      "name": "Old Book",
+      "text": "Attack her core beliefs - they are outdated, unimaginative, boooring.",
+      "picture": ""
+    },
+    {
+      "id": "attack.4",
+      "type": "Attack",
+      "power": 4,
+      "name": "Light bulb",
+      "text": "You're Tesla-smart, capable, successful. Outsmart her with complex research and data.",
+      "picture": ""
+    },
+    {
+      "id": "defend.1",
+      "type": "Defend",
+      "power": 1,
+      "name": "Pinnochio",
+      "text": "A little white lie never killed nobody. Tweak the truth, say what one might want to hear.",
+      "picture": ""
+    },
+    {
+      "id": "defend.2",
+      "type": "Defend",
+      "power": 2,
+      "name": "Theatre Masks",
+      "text": "Humour is the ultimate defence. Don your deflection mask and get ready to laugh!",
+      "picture": ""
+    },
+    {
+      "id": "defend.3",
+      "type": "Defend",
+      "power": 3,
+      "name": "Tree",
+      "text": "Change the subject: dodge questions about your private life and ask about her garden instead.",
+      "picture": ""
+    },
+    {
+      "id": "defend.4",
+      "type": "Defend",
+      "power": 4,
+      "name": "Brick Wall",
+      "text": "Build an impenetrable wall: set a boundary and move on. It's a happy occasion, after all.",
+      "picture": ""
+    }
+  ],
+  "opponentCards": [
+    {
+      "id": "attack.1",
+      "type": "Attack",
+      "power": 1,
+      "name": "Megaphone",
+      "text": "I'm not raising my voice, I can't hear well.",
+      "picture": ""
+    },
+    {
+      "id": "attack.2",
+      "type": "Attack",
+      "power": 2,
+      "name": "College Degree",
+      "text": "A liberal arts degree is the perfect qualification for flipping burgers.",
+      "picture": ""
+    },
+    {
+      "id": "attack.3",
+      "type": "Attack",
+      "power": 3,
+      "name": "Wedding Ring",
+      "text": "You should've put that ring on ages ago.",
+      "picture": ""
+    },
+    {
+      "id": "attack.4",
+      "type": "Attack",
+      "power": 4,
+      "name": "Crying Baby",
+      "text": "A house without a baby is like a cat without its mittens.",
+      "picture": ""
+    },
+    {
+      "id": "defend.1",
+      "type": "Defend",
+      "power": 1,
+      "name": "Apple",
+      "text": "One apple a day, takes the doctor away. And your auntie is happy.",
+      "picture": ""
+    },
+    {
+      "id": "defend.2",
+      "type": "Defend",
+      "power": 2,
+      "name": "Old Times",
+      "text": "This wasn't even the issue back in my day.",
+      "picture": ""
+    },
+    {
+      "id": "defend.3",
+      "type": "Defend",
+      "power": 3,
+      "name": "Love",
+      "text": "Jesus loved his enemies.",
+      "picture": ""
+    },
+    {
+      "id": "defend.4",
+      "type": "Defend",
+      "power": 4,
+      "name": "Passive Aggressive Pigeon",
+      "text": "I didn't shit the human out - the human shit me out.",
+      "picture": ""
+    }
+  ],
+  "environment": [
+    {
+      "effect": "TakeItEasy",
+      "name": "Take it easy",
+      "rule": "Reduce your stress by 2.",
+      "quotes": [
+        "Take a breather, go for a toilet break.",
+        "Light a cigarette.",
+        "Make everyone coffee.",
+        "Refill everyone's glass with rakija."
+      ],
+      "picture": ""
+    },
+    {
+      "effect": "DadJoke",
+      "name": "Dad joke",
+      "rule": "Both players gain 1 stress; your next attack gets +1 value.",
+      "quotes": [
+        "What do you call a fake noodle? An impasta!",
+        "I used to hate facial hair, but then it grew on me.",
+        "Did you hear about the guy who's afraid of escalators? He takes steps to avoid them.",
+        "What did one eye say to the other? 'Between us, something smells.'"
+      ],
+      "picture": ""
+    },
+    {
+      "effect": "BeerHazard",
+      "name": "The sneaky distraction",
+      "rule": "The next attack against you gets -1 value, to a minimum of 0.",
+      "quotes": [
+        "Your uncle accidentally spills beer on your opponent.",
+        "Mom asks if grandma took her pills.",
+        "Dad farts.",
+        "A telephone rings, the annoying uncle from Germany is calling."
+      ],
+      "picture": ""
+    }
+  ],
+  "dialogueRounds": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17
+  ],
+  "dialogue": [
+    {
+      "opponentLine": "I haven't seen you in ages! You're looking kinda thin. Are you eating anything back home?",
+      "playerLine": "It's rude to comment on someone's weight."
+    },
+    {
+      "opponentLine": "It's time for you to settle down, isn't it? When I was your age, I already had two children.",
+      "playerLine": "And two broken marriages... and a drinking problem."
+    },
+    {
+      "opponentLine": "Are you even talking to us? You're staring at that devil's device of yours all the time.",
+      "playerLine": "I'll remember this the next time you ask me to connect your Wi-Fi."
+    },
+    {
+      "opponentLine": "Oh, have you heard about little Johnny? He's already bought his second car! Are you still riding around on that old, dirty bicycle of yours?",
+      "playerLine": "I also heard about his massive debt."
+    },
+    {
+      "opponentLine": "Watch your tone! You keep raising your voice!",
+      "playerLine": "I only care about you, Auntie. You can't hear very well, and I want you to feel included."
+    },
+    {
+      "opponentLine": "Why are you kids so depressed nowadays? Back in my day, we had nothing, and yet we were still satisfied and grateful.",
+      "playerLine": "Yeah, that's why you drank a bottle a day and your husband beat you up."
+    },
+    {
+      "opponentLine": "Why are you wearing those old rags? You should try wearing something more colorful.",
+      "playerLine": "Sure, I'll take inspiration from your stylish outfit."
+    },
+    {
+      "opponentLine": "Why do you keep spending your money on psychotherapy? You should save up and buy something useful.",
+      "playerLine": "If you'd gone to therapy, this dinner would be much more pleasant."
+    },
+    {
+      "opponentLine": "You kids these days think everything is hard and do nothing but complain. Back in my day, we walked to school and worked in the fields with our parents without saying a word.",
+      "playerLine": "Well, that's why you're all such joyful and happy adults today."
+    }
+  ],
+  "shuffleDialogue": true,
+  "introLetter": "Hi, sweetie,\n\nHow are you? Why aren't you calling your worried mom and dad? We might as well be dead!\n\nBut we're still alive and kicking, so please come over and enjoy our special three-course meal. We know you're not eating well in that big city of yours... All that pizza is going to kill you.\n\nWe're looking forward to seeing you soon, sweetie pie!\n\nP.S. Your aunt is invited, too. We all know she's a few cards short of a full deck, but she means well. Please be nice to her!\n",
+  "scene": [
+    {
+      "art": "Circle.png",
+      "x": 0,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "rotation": 0,
+      "flipX": false,
+      "order": 1,
+      "color": "FFFFFFFF",
+      "breathe": false,
+      "opponent": false
+    }
+  ],
+  "library": [
+    "Circle.png"
+  ],
+  "bubbleOffset": {
+    "x": -0.09086459875106812,
+    "y": -0.161981463432312
+  }
+}
